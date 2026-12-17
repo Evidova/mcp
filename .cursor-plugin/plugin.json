@@ -1,0 +1,7 @@
+{
+  "name": "evidova",
+  "displayName": "Evidova",
+  "description": "Quality scores, failed rules and conversations of your voice and chat AI agents.",
+  "homepage": "https://evidova.com/docs/mcp",
+  "mcpServers": "./mcp.json"
+}

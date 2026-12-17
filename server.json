@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.evidova/evidova",
+  "title": "Evidova",
+  "description": "Read quality scores, failed rules and conversations of your voice and chat AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://evidova.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/Evidova/mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.evidova.com/mcp"
+    }
+  ]
+}
