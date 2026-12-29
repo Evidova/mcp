@@ -85,7 +85,7 @@ Change tools, off until a workspace admin opens them:
 |---|---|
 | `update_incident` | Set an alert's triage status, add a note, or both |
 | `decide_review` | Approve or reject a suggestion |
-| `score_conversation` | Score one conversation now. The first call shows the price and spends nothing |
+| `score_conversation` | Score one conversation now. The first call says how many more this month's limit has room for, and uses nothing. A second call with `confirm` uses the limit |
 | `push_conversation` | Send one conversation in, to be scored with the agent's others |
 
 ## Safety
